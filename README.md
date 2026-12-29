@@ -4,7 +4,9 @@ O arquivo [`missoes.json`](missoes.json) contém as missões diárias. O workflo
 do GitHub Actions embaralha a lista `diarias` diariamente, salva a nova ordem
 no repositório e publica o JSON no GitHub Pages.
 
-Após a primeira publicação, o arquivo fica disponível em:
+Na primeira vez, habilite o GitHub Pages em **Settings → Pages → Build and
+deployment → Source → GitHub Actions**. Depois que uma execução do workflow
+terminar com sucesso, o arquivo fica disponível em:
 
 https://luizgustavosoaresdias245-del.github.io/missoes/missoes.json
 
