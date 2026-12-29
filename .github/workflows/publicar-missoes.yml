@@ -38,9 +38,14 @@ jobs:
           fi
 
       - name: Preparar artefato do Pages
+        run: |
+          mkdir -p _site
+          cp missoes.json _site/missoes.json
+
+      - name: Enviar artefato do Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: missoes.json
+          path: _site
 
       - name: Publicar no GitHub Pages
         id: deployment
