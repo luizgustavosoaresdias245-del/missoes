@@ -1,36 +1,12 @@
 {
   "diarias": [
     [
-      "d-dupla",
-      "Dupla do dia",
-      "Jogue 2 jogos diferentes",
-      "jogos",
-      2,
-      40
-    ],
-    [
-      "d-favorito",
-      "Escolha do coração",
-      "Tenha 1 jogo favorito",
-      "favoritos",
+      "d-sorte",
+      "Sorte do dia",
+      "Jogue 5 min de um jogo sorteado",
+      "sorteados",
       1,
-      20
-    ],
-    [
-      "d-meia",
-      "Meia horinha",
-      "Some 30 minutos de jogo",
-      "minutos",
-      30,
       40
-    ],
-    [
-      "d-joga",
-      "Partida do dia",
-      "Termine 1 sessão de 5 min ou mais",
-      "sessoes",
-      1,
-      30
     ],
     [
       "d-convite",
@@ -41,11 +17,19 @@
       25
     ],
     [
-      "d-sorte",
-      "Sorte do dia",
-      "Jogue 5 min de um jogo sorteado",
-      "sorteados",
-      1,
+      "d-quinze",
+      "Quinze minutos",
+      "Some 15 minutos de jogo",
+      "minutos",
+      15,
+      30
+    ],
+    [
+      "d-meia",
+      "Meia horinha",
+      "Some 30 minutos de jogo",
+      "minutos",
+      30,
       40
     ],
     [
@@ -57,11 +41,27 @@
       20
     ],
     [
-      "d-quinze",
-      "Quinze minutos",
-      "Some 15 minutos de jogo",
-      "minutos",
-      15,
+      "d-favorito",
+      "Escolha do coração",
+      "Tenha 1 jogo favorito",
+      "favoritos",
+      1,
+      20
+    ],
+    [
+      "d-dupla",
+      "Dupla do dia",
+      "Jogue 2 jogos diferentes",
+      "jogos",
+      2,
+      40
+    ],
+    [
+      "d-joga",
+      "Partida do dia",
+      "Termine 1 sessão de 5 min ou mais",
+      "sessoes",
+      1,
       30
     ]
   ]
