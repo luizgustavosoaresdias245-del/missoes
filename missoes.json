@@ -1,28 +1,20 @@
 {
   "diarias": [
     [
+      "d-dupla",
+      "Passeio pelo catálogo",
+      "Experimente 2 jogos diferentes, nem que seja por uma partida",
+      "jogos",
+      2,
+      30
+    ],
+    [
       "d-quinze",
       "Esquenta sem pressa",
       "Jogue por 10 minutos no seu ritmo",
       "minutos",
       10,
       15
-    ],
-    [
-      "d-sorte",
-      "Destino surpresa",
-      "Jogue por 5 minutos no jogo escolhido no sorteio",
-      "sorteados",
-      1,
-      30
-    ],
-    [
-      "d-meia",
-      "Maratona de bolso",
-      "Some 20 minutos de jogo ao longo do dia",
-      "minutos",
-      20,
-      25
     ],
     [
       "d-joga",
@@ -33,6 +25,14 @@
       20
     ],
     [
+      "d-favorito",
+      "Coroa do dia",
+      "Marque um jogo como favorito para destacar sua próxima aventura",
+      "favoritos",
+      1,
+      15
+    ],
+    [
       "d-pausa",
       "Pausa de herói",
       "Ative o lembrete de pausa para cuidar do seu ritmo",
@@ -41,20 +41,20 @@
       15
     ],
     [
-      "d-dupla",
-      "Passeio pelo catálogo",
-      "Experimente 2 jogos diferentes, nem que seja por uma partida",
-      "jogos",
-      2,
-      30
+      "d-meia",
+      "Maratona de bolso",
+      "Some 20 minutos de jogo ao longo do dia",
+      "minutos",
+      20,
+      25
     ],
     [
-      "d-favorito",
-      "Coroa do dia",
-      "Marque um jogo como favorito para destacar sua próxima aventura",
-      "favoritos",
+      "d-sorte",
+      "Destino surpresa",
+      "Jogue por 5 minutos no jogo escolhido no sorteio",
+      "sorteados",
       1,
-      15
+      30
     ]
   ]
 }
