@@ -25,11 +25,11 @@
       30
     ],
     [
-      "d-favorito",
-      "Coroa do dia",
-      "Marque um jogo como favorito para destacar sua próxima aventura",
-      "favoritos",
-      1,
+      "d-quinze",
+      "Esquenta sem pressa",
+      "Jogue por 10 minutos no seu ritmo",
+      "minutos",
+      10,
       15
     ],
     [
@@ -41,18 +41,18 @@
       20
     ],
     [
-      "d-quinze",
-      "Esquenta sem pressa",
-      "Jogue por 10 minutos no seu ritmo",
-      "minutos",
-      10,
-      15
-    ],
-    [
       "d-pausa",
       "Pausa de herói",
       "Ative o lembrete de pausa para cuidar do seu ritmo",
       "pausa",
+      1,
+      15
+    ],
+    [
+      "d-favorito",
+      "Coroa do dia",
+      "Marque um jogo como favorito para destacar sua próxima aventura",
+      "favoritos",
       1,
       15
     ]
