@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de Privacidade do aplicativo Xbox Player.">
+  <meta name="robots" content="index,follow">
+  <title>Política de Privacidade | Xbox Player</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0e121c; --panel:#171e2b; --text:#eef2f8; --muted:#aab5c5; --accent:#ffaa28; --line:#2b3546; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:52px 20px 36px; border-bottom:1px solid var(--line); background:linear-gradient(135deg,#171e2b,#0e121c 70%); }
+    .wrap { width:min(900px,100% - 36px); margin:0 auto; }
+    .tag { color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+    h1 { margin:10px 0; font-size:clamp(2rem,6vw,3.2rem); line-height:1.1; }
+    h2 { margin:34px 0 10px; font-size:1.25rem; color:var(--accent); }
+    p,li { color:var(--muted); }
+    strong { color:var(--text); }
+    a { color:var(--accent); }
+    main { padding:30px 0 60px; }
+    .notice { padding:16px 18px; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; background:var(--panel); }
+    footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:.9rem; }
+    ul { padding-left:22px; }
+    li { margin:7px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="tag">Xbox Player</div>
+      <h1>Política de Privacidade</h1>
+      <p>Transparência sobre os dados usados pelo aplicativo e pelo serviço Semiutil.</p>
+      <p><strong>Última atualização:</strong> 1º de janeiro de 2027</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="notice">
+      Esta política descreve o Xbox Player e sua integração com o servidor Semiutil, usado para recursos de avisos e ranking. O uso desses recursos é separado do login da Microsoft/Xbox.
+    </div>
+
+    <h2>1. Quem opera o aplicativo</h2>
+    <p>O Xbox Player é um aplicativo independente. Para dúvidas, solicitações ou assuntos relacionados à privacidade, entre em contato pelo e-mail <a href="mailto:suporte.xboxplayer@proton.me">suporte.xboxplayer@proton.me</a>.</p>
+
+    <h2>2. Login Microsoft e conteúdo Xbox</h2>
+    <p>O acesso à página do Xbox ocorre por meio de um WebView, que exibe páginas e serviços da Microsoft/Xbox. As credenciais de login são inseridas nesses serviços, não no cadastro do ranking Semiutil. O Semiutil não precisa receber sua senha Microsoft nem seus cookies de sessão para oferecer avisos e ranking. O tratamento de dados feito pela Microsoft/Xbox é regido pelas políticas e configurações da própria Microsoft.</p>
+
+    <h2>3. Dados tratados pelo Semiutil</h2>
+    <p>Quando você escolhe participar do ranking, o serviço pode tratar:</p>
+    <ul>
+      <li><strong>Apelido:</strong> nome escolhido para aparecer no ranking.</li>
+      <li><strong>Identificador interno:</strong> código aleatório usado para localizar o perfil no serviço.</li>
+      <li><strong>Pontuação semanal (XP):</strong> valor enviado pelo aplicativo para atualizar sua posição.</li>
+      <li><strong>Credencial técnica do ranking:</strong> um token aleatório é emitido para o dispositivo; o servidor guarda uma representação criptográfica (hash) desse token para reconhecer futuras solicitações.</li>
+      <li><strong>Endereço IP:</strong> pode ser utilizado temporariamente pelo servidor para limitar excesso de solicitações e cadastros. O código do Semiutil não o adiciona ao registro de perfil do ranking.</li>
+    </ul>
+    <p>O ranking público pode exibir seu apelido e sua pontuação semanal. Não use no apelido informações pessoais que você não queira tornar públicas.</p>
+
+    <h2>4. Dados mantidos no dispositivo</h2>
+    <p>O Xbox Player também possui recursos locais, como o Passe, preferências visuais, missões e progresso. Informações mantidas localmente permanecem no dispositivo, salvo quando um recurso específico as envia ao servidor. A integração Semiutil descrita nesta política recebe os dados de ranking indicados acima e não recebe automaticamente todo o histórico local do Passe.</p>
+
+    <h2>5. Microfone e áudio</h2>
+    <p>O aplicativo pode solicitar permissão de microfone para recursos usados junto à página do Xbox. O áudio utilizado nesses recursos é destinado à página ou serviço Xbox ativo. As rotas do backend Semiutil examinadas não recebem nem armazenam gravações de áudio.</p>
+
+    <h2>6. Para que os dados são usados</h2>
+    <ul>
+      <li>criar e manter um perfil no ranking opcional;</li>
+      <li>atualizar a pontuação semanal e ordenar o ranking;</li>
+      <li>exibir avisos publicados para os usuários;</li>
+      <li>proteger o serviço contra excesso de solicitações e cadastros automatizados;</li>
+      <li>moderar perfis que violem as regras do serviço.</li>
+    </ul>
+    <p>O Semiutil não usa os dados do ranking para autenticar sua conta Microsoft.</p>
+
+    <h2>7. Armazenamento, fornecedores e segurança</h2>
+    <p>Os dados do ranking e os avisos são mantidos pelo backend Semiutil. Conforme a configuração ativa, o serviço utiliza Redis ou arquivos no ambiente de hospedagem para persistência. A infraestrutura de hospedagem e o provedor de armazenamento podem processar dados técnicos necessários para operar o serviço.</p>
+    <p>O backend aplica medidas como tokens aleatórios, armazenamento de hash da credencial do ranking, limitação de solicitações e respostas sem cache. Nenhum método de transmissão ou armazenamento é totalmente livre de riscos; mantenha o aplicativo atualizado e não compartilhe seu token de ranking.</p>
+
+    <h2>8. Retenção e exclusão</h2>
+    <p>Os dados do perfil permanecem no ranking enquanto o perfil existir ou até que sejam removidos por solicitação ou moderação. O serviço disponibiliza uma operação de exclusão do próprio perfil do ranking. Se não conseguir encontrá-la no aplicativo, envie uma solicitação para <a href="mailto:suporte.xboxplayer@proton.me?subject=Exclus%C3%A3o%20de%20dados%20do%20Xbox%20Player">suporte.xboxplayer@proton.me</a>, informando o apelido do ranking e pedindo a exclusão. Não envie senha Microsoft, token ou outros segredos por e-mail.</p>
+    <p>Registros técnicos mantidos pelo provedor de hospedagem podem seguir os prazos e procedimentos próprios desse provedor.</p>
+
+    <h2>9. Seus direitos</h2>
+    <p>Você pode solicitar confirmação do tratamento, acesso, correção ou exclusão de dados pessoais, nos termos da legislação aplicável, incluindo a Lei Geral de Proteção de Dados (LGPD). Use o contato informado nesta página. Para proteger o perfil, poderemos pedir informações razoáveis para confirmar que a solicitação é legítima, sem solicitar sua senha Microsoft.</p>
+
+    <h2>10. Crianças e adolescentes</h2>
+    <p>O aplicativo não deve ser usado para publicar dados pessoais no apelido ou no ranking. Se um responsável entender que dados de uma criança ou adolescente foram enviados indevidamente, poderá entrar em contato pelo e-mail de suporte para solicitar análise e remoção.</p>
+
+    <h2>11. Alterações nesta política</h2>
+    <p>Esta política poderá ser atualizada quando o aplicativo, o Semiutil ou suas práticas de dados mudarem. A data no início da página indicará a revisão mais recente. Consulte esta página periodicamente.</p>
+
+    <h2>12. Contato</h2>
+    <p>Para questões sobre privacidade e dados do Xbox Player: <a href="mailto:suporte.xboxplayer@proton.me">suporte.xboxplayer@proton.me</a>.</p>
+  </main>
+  <footer><div class="wrap">Xbox Player · Política de Privacidade</div></footer>
+</body>
+</html>
