@@ -1,6 +1,14 @@
 {
   "diarias": [
     [
+      "d-favorito",
+      "Coroa do dia",
+      "Marque um jogo como favorito para destacar sua próxima aventura",
+      "favoritos",
+      1,
+      15
+    ],
+    [
       "d-sorte",
       "Destino surpresa",
       "Jogue por 5 minutos no jogo escolhido no sorteio",
@@ -15,14 +23,6 @@
       "minutos",
       20,
       25
-    ],
-    [
-      "d-dupla",
-      "Passeio pelo catálogo",
-      "Experimente 2 jogos diferentes, nem que seja por uma partida",
-      "jogos",
-      2,
-      30
     ],
     [
       "d-quinze",
@@ -41,18 +41,18 @@
       20
     ],
     [
+      "d-dupla",
+      "Passeio pelo catálogo",
+      "Experimente 2 jogos diferentes, nem que seja por uma partida",
+      "jogos",
+      2,
+      30
+    ],
+    [
       "d-pausa",
       "Pausa de herói",
       "Ative o lembrete de pausa para cuidar do seu ritmo",
       "pausa",
-      1,
-      15
-    ],
-    [
-      "d-favorito",
-      "Coroa do dia",
-      "Marque um jogo como favorito para destacar sua próxima aventura",
-      "favoritos",
       1,
       15
     ]
